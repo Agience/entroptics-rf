@@ -1,0 +1,35 @@
+{
+  "title": "Entroptics-RF: a parameter-free physical layer on a keyed optical aperture",
+  "description": "A radio physical layer in which the transmitted signal is an entropy-matched screen: a seed-keyed optical aperture carries the payload in its coherent modes, and the receiver reads the whole geometry (rate ratio, row offset, carrier, width and alphabet) from the capture itself, with nothing pre-shared but an optional key. There are no pilots, preambles, guard intervals, cyclic prefixes or FFTs in the codec path. Includes the paper, the implementation, a blind-detector battery with positive controls, and drivers for ADALM-Pluto and RTL-SDR bench hardware.",
+  "upload_type": "software",
+  "license": "AGPL-3.0-only",
+  "creators": [
+    {
+      "name": "Sessford, Ikailo John",
+      "affiliation": "Ikailo Inc.",
+      "orcid": "0009-0002-0150-4027"
+    }
+  ],
+  "keywords": [
+    "software-defined radio",
+    "physical layer",
+    "blind acquisition",
+    "low detectability",
+    "parameter-free",
+    "singular value decomposition",
+    "Entroptics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Agience/entroptics-rf",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.21273400",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ],
+  "version": "0.1.2"
+}
